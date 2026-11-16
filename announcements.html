@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maris Hotel - Tüm Duyurular ve Kampanyalar</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <link href="img/favicon.ico" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">  
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Yükleniyor...</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="container-fluid bg-dark px-0">
+            <div class="row gx-0">
+                <div class="col-lg-3 bg-dark d-none d-lg-block">
+                    <a href="index.html" class="navbar-brand w-100 h-100 m-0 p-0 d-flex align-items-center justify-content-center">
+                        <h1 class="m-0 text-primary text-uppercase">Maris Hotel</h1>
+                    </a>
+                </div>
+                <div class="col-lg-9">
+                    <div class="row gx-0 bg-white d-none d-lg-flex">
+                        <div class="col-lg-7 px-5 text-start">
+                            <div class="h-100 d-inline-flex align-items-center py-2 me-4">
+                                <i class="fa fa-envelope text-primary me-2"></i>
+                                <p class="mb-0">info@marishotel.com</p>
+                            </div>
+                            <div class="h-100 d-inline-flex align-items-center py-2">
+                                <i class="fa fa-phone-alt text-primary me-2"></i>
+                                <p class="mb-0">+90 212 555 0190</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 px-5 text-end">
+                            <div class="d-inline-flex align-items-center py-2">
+                                <a class="me-3" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="me-3" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="me-3" href=""><i class="fab fa-linkedin-in"></i></a>
+                                <a class="me-3" href=""><i class="fab fa-instagram"></i></a>
+                                <a class="" href=""><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <nav class="navbar navbar-expand-lg bg-dark navbar-dark p-3 p-lg-0">
+                        <a href="index.html" class="navbar-brand d-block d-lg-none">
+                            <h1 class="m-0 text-primary text-uppercase">Maris Hotel</h1>
+                        </a>
+                        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                            <div class="navbar-nav mr-auto py-0">
+                                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+                                <a href="about.html" class="nav-item nav-link">Hakkımızda</a>
+                                <a href="service.html" class="nav-item nav-link">Hizmetlerimiz</a>
+                                <a href="room.html" class="nav-item nav-link">Odalarımız</a>
+                                <div class="nav-item dropdown">
+                                    <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Sayfalar / Birimler</a>
+                                    <div class="dropdown-menu rounded-0 m-0">
+                                        <a href="booking.html" class="dropdown-item">Rezervasyon</a>
+                                        <a href="team.html" class="dropdown-item">Ekibimiz</a>
+                                        <a href="testimonial.html" class="dropdown-item">Yorumlar</a>
+                                        <a href="stats.html" class="dropdown-item">Hizmet istatistikleri</a>
+                                        <a href="announcements.html" class="dropdown-item active">Tüm Duyurular</a>
+                                        <a href="admin.html" class="dropdown-item text-primary fw-bold">Yönetim Paneli (Admin)</a>
+                                    </div>
+                                </div>
+                                <a href="contact.html" class="nav-item nav-link">İletişim</a>
+                            </div>
+                            <a href="room.html" class="btn btn-primary rounded-0 py-4 px-md-5 d-none d-lg-block">Hemen Yer Ayırt<i class="fa fa-arrow-right ms-3"></i></a>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sayfa Başlığı -->
+        <div class="container-fluid page-header mb-5 p-0" style="background-image: url(img/carousel-1.jpg);">
+            <div class="container-fluid page-header-inner py-5">
+                <div class="container text-center pb-5">
+                    <h1 class="display-3 text-white mb-3 animated slideInDown">Duyurular & Kampanyalar</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center text-uppercase">
+                            <li class="breadcrumb-item"><a href="index.html">Ana Sayfa</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Tüm Duyurular</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tüm Duyurular Listesi (En Yeniden En Eskiye Kronolojik Sıralı) -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h6 class="section-title text-center text-primary text-uppercase">Duyuru Arşivi</h6>
+                    <h1 class="mb-2">En Yeniden En Eskiye <span class="text-primary text-uppercase">Tüm Duyurularımız</span></h1>
+                    <p class="text-muted mb-5">Otelimize ait güncel kampanyalar, etkinlikler ve resmi duyurularımız bu sayfada kronolojik olarak listelenmektedir.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- 1. En Yeni Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-primary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">12 Kasım 2026 - En Yeni</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF, Word ve Görsel Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Yaz Sezonu Erken Rezervasyon Kampanyası</h4>
+                            <p class="mb-3">2027 yaz sezonu için şimdiden yerinizi ayırtın, %25'e varan indirim fırsatlarından ve ücretsiz iptal güvencesinden yararlanın.</p>
+                            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#arsivModal1">Detayları ve Dosyaları Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- 2. Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-primary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">10 Kasım 2026</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF ve Görsel Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Geleneksel Türk Kahvesi & Lezzet Atölyesi</h4>
+                            <p class="mb-3">Usta baristalarımız eşliğinde gerçekleştirilecek kahve demleme teknikleri ve tatlı eşleştirme atölyemize tüm otel misafirlerimiz davetlidir.</p>
+                            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#arsivModal2">Detayları ve Dosyaları Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- 3. Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-primary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">05 Kasım 2026</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Kadınlara Özel Güzellik ve Bakım İndirimi</h4>
+                            <p class="mb-3">Tesisimiz bünyesindeki güzellik salonunda hafta içi tüm cilt bakımı ve masaj seanslarında %20 indirim uygulanmaktadır.</p>
+                            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#arsivModal3">Detayları ve Dosyaları Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- 4. Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-primary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">01 Kasım 2026</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF ve Görsel Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Haftasonu Canlı Müzik Dinletisi</h4>
+                            <p class="mb-3">Boğaz manzaralı teras restoranımızda her Cuma ve Cumartesi akşamı akustik canlı müzik dinletisi sizlerle.</p>
+                            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#arsivModal4">Detayları ve Dosyaları Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- 5. Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-primary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">28 Ekim 2026</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF ve Word Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Profesyonel Yoga ve Sağlıklı Yaşam Kampı</h4>
+                            <p class="mb-3">Doğayla iç içe huzurlu bir hafta sonu geçirmek isteyen misafirlerimiz için uzman eğitmen eşliğinde yoga kampı başlıyor.</p>
+                            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#arsivModal5">Detayları ve Dosyaları Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- 6. Eski Duyuru -->
+                    <div class="col-12 wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="bg-light rounded p-4 shadow-sm border-start border-5 border-secondary">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-secondary">15 Ekim 2026</span>
+                                <small class="text-muted"><i class="fa fa-paperclip me-1"></i> PDF Ekli</small>
+                            </div>
+                            <h4 class="mb-2">Sonbahar Gurme Tadım Günleri Sona Erdi</h4>
+                            <p class="mb-3">Ekim ayı boyunca düzenlediğimiz yöresel lezzetler tadım haftamıza yoğun ilgi gösteren tüm misafirlerimize teşekkür ederiz.</p>
+                            <button type="button" class="btn btn-sm btn-secondary" data-bs-toggle="modal" data-bs-target="#arsivModal6">Detayları Gör</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modallar -->
+        <div class="modal fade" id="arsivModal1" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-primary text-white">
+                        <h5 class="modal-title text-white">Yaz Sezonu Erken Rezervasyon Kampanyası</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>2027 yaz sezonunda Maris Hotel ayrıcalığıyla tatil yapmak isteyen misafirlerimiz için erken rezervasyon fırsatları başlamıştır.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Kampanya_Broşürü.pdf</a></li>
+                            <li><i class="fa fa-file-word text-primary me-2"></i><a href="#">Şartlar_Ve_Koşullar.docx</a></li>
+                            <li><i class="fa fa-image text-success me-2"></i><a href="#">Kampanya_Görseli.jpg</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="arsivModal2" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-primary text-white">
+                        <h5 class="modal-title text-white">Geleneksel Türk Kahvesi & Lezzet Atölyesi</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Usta aşçılarımız ve baristalarımız eşliğinde otelimizin kahve köşesinde düzenlenecek olan Türk kahvesi demleme teknikleri atölyemize tüm misafirlerimiz davetlidir.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Atölye_Programi.pdf</a></li>
+                            <li><i class="fa fa-image text-success me-2"></i><a href="#">Kahve_Kosesi.png</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="arsivModal3" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-primary text-white">
+                        <h5 class="modal-title text-white">Kadınlara Özel Güzellik ve Bakım İndirimi</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Tesisimiz bünyesindeki güzellik salonunda hafta içi günlerinde geçerli olmak üzere tüm cilt bakımı seanslarında %20 indirim uygulanmaktadır.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Guzellik_Fiyat_Listesi.pdf</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="arsivModal4" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-primary text-white">
+                        <h5 class="modal-title text-white">Haftasonu Canlı Müzik Dinletisi</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Boğaz manzaralı teras restoranımızda her Cuma ve Cumartesi akşamı saat 19:00 - 22:00 arasında akustik canlı müzik dinletisi sizleri bekliyor.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Muzik_Takvimi.pdf</a></li>
+                            <li><i class="fa fa-image text-success me-2"></i><a href="#">Teras_Sahne.jpg</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="arsivModal5" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-primary text-white">
+                        <h5 class="modal-title text-white">Profesyonel Yoga ve Sağlıklı Yaşam Kampı</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Uzman eğitmenler eşliğinde sabah yogası ve sağlıklı beslenme seminerleri düzenlenmektedir.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Kamp_Detaylari.pdf</a></li>
+                            <li><i class="fa fa-file-word text-primary me-2"></i><a href="#">Basvuru_Formu.docx</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="arsivModal6" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header bg-secondary text-white">
+                        <h5 class="modal-title text-white">Sonbahar Gurme Tadım Günleri</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Ekim ayı boyunca düzenlediğimiz yöresel lezzetler tadım haftamız başarıyla tamamlanmıştır.</p>
+                        <hr>
+                        <h6>Ekli Dosyalar:</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fa fa-file-pdf text-danger me-2"></i><a href="#">Etkinlik_Bulteni.pdf</a></li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="container-fluid bg-dark text-light footer wow fadeIn mt-5" data-wow-delay="0.1s">
+            <div class="container pb-5">
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bg-primary rounded p-4">
+                            <a href="index.html"><h1 class="text-white text-uppercase mb-3">Maris Hotel</h1></a>
+                            <p class="text-white mb-0">Konforlu ve unutulmaz bir konaklama deneyimi için sizleri Maris Hotel'e bekliyoruz.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <h6 class="section-title text-start text-primary text-uppercase mb-4">İletişim</h6>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Yıldız Mahallesi, Çırağan Caddesi No: 28, Beşiktaş/İstanbul</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+90 212 300 00 00</p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@marishotel.com</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <h6 class="section-title text-start text-primary text-uppercase mb-4">Hızlı Bağlantılar</h6>
+                        <a class="btn btn-link" href="about.html">Hakkımızda</a>
+                        <a class="btn btn-link" href="contact.html">İletişim</a>
+                        <a class="btn btn-link" href="room.html">Odalarımız</a>
+                        <a class="btn btn-link" href="stats.html">Sayılarla Maris Hotel</a>
+                    </div>
+                    <div class="col-md-6 col-lg-2">
+                        <h6 class="section-title text-start text-primary text-uppercase mb-4">Sosyal Medya</h6>
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="copyright">
+                    <div class="row">
+                        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                            &copy; <a class="border-bottom" href="#">Maris Hotel</a>, Tüm Hakları Saklıdır.
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <div class="footer-menu">
+                                <a href="index.html">Ana Sayfa</a>
+                                <a href="contact.html">Destek</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
